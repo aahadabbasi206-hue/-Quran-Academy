@@ -1,0 +1,2453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Orhan Quran Academy provides high-quality online Quran education with proper Tajweed for kids and adults. Join our flexible 1-on-1 classes with experienced tutors.">
+  <title>Orhan Quran Academy | Learn Holy Quran Online with Tajweed</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800;900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <style>
+    /* ----------------------------------------------------
+       1. DESIGN SYSTEM & VARIABLES
+       ---------------------------------------------------- */
+    :root {
+      /* Colors */
+      --primary: #064e3b;          /* Emerald 900 */
+      --primary-medium: #047857;   /* Emerald 700 */
+      --primary-light: #0f766e;    /* Teal 700 */
+      --primary-soft: #ecfdf5;     /* Emerald 50 */
+      --gold: #d4af37;             /* Metallic Gold */
+      --gold-dark: #b45309;        /* Amber 800 */
+      --gold-light: #fef3c7;       /* Amber 100 */
+      --gold-gradient: linear-gradient(135deg, #d4af37 0%, #b45309 100%);
+      --emerald-gradient: linear-gradient(135deg, #064e3b 0%, #0f766e 100%);
+      
+      --text-main: #0f172a;        /* Slate 900 */
+      --text-muted: #475569;      /* Slate 600 */
+      --text-white: #ffffff;
+      
+      --bg-white: #ffffff;
+      --bg-alt: #f8fafc;           /* Slate 50 */
+      --bg-cream: #faf7f0;         /* Islamic soft cream */
+      --bg-dark: #022c22;          /* Very dark emerald */
+      
+      /* Typography */
+      --font-heading: 'Playfair Display', serif;
+      --font-body: 'Plus Jakarta Sans', sans-serif;
+      --font-logo: 'Cinzel', serif;
+      
+      /* Layout & Shadows */
+      --border-radius-sm: 8px;
+      --border-radius-md: 16px;
+      --border-radius-lg: 24px;
+      --border-radius-xl: 32px;
+      
+      --shadow-sm: 0 2px 4px rgba(0,0,0,0.05);
+      --shadow-md: 0 4px 20px rgba(6, 78, 59, 0.08);
+      --shadow-lg: 0 10px 30px rgba(6, 78, 59, 0.12);
+      --shadow-xl: 0 20px 40px rgba(0,0,0,0.15);
+      
+      --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      
+      /* Scrollbar */
+      scroll-behavior: smooth;
+    }
+
+    /* ----------------------------------------------------
+       2. BASE RESET & UTILITIES
+       ---------------------------------------------------- */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    
+    body {
+      font-family: var(--font-body);
+      color: var(--text-main);
+      background-color: var(--bg-white);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    
+    a {
+      text-decoration: none;
+      color: inherit;
+      transition: var(--transition);
+    }
+    
+    ul {
+      list-style: none;
+    }
+    
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+    
+    h1, h2, h3, h4, h5, h6 {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      line-height: 1.25;
+    }
+    
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 28px;
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 15px;
+      border-radius: 50px;
+      border: 2px solid transparent;
+      cursor: pointer;
+      transition: var(--transition);
+      gap: 8px;
+    }
+    
+    .btn-primary {
+      background: var(--gold-gradient);
+      color: var(--text-white);
+      box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+    }
+    
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(212, 175, 55, 0.5);
+    }
+    
+    .btn-secondary {
+      background: transparent;
+      color: var(--primary);
+      border-color: var(--primary);
+    }
+    
+    .btn-secondary:hover {
+      background: var(--primary);
+      color: var(--text-white);
+      transform: translateY(-3px);
+    }
+    
+    .btn-white-outline {
+      background: transparent;
+      color: var(--text-white);
+      border-color: var(--gold);
+    }
+    
+    .btn-white-outline:hover {
+      background: var(--gold-gradient);
+      color: var(--text-white);
+      transform: translateY(-3px);
+      border-color: transparent;
+    }
+    
+    /* Section Styles */
+    section {
+      padding: 100px 0;
+      position: relative;
+    }
+    
+    .section-tag {
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--gold-dark);
+      margin-bottom: 12px;
+      display: inline-block;
+    }
+    
+    .section-title {
+      font-size: 38px;
+      color: var(--primary);
+      margin-bottom: 20px;
+      position: relative;
+    }
+    
+    .section-title span {
+      color: var(--gold-dark);
+    }
+    
+    .section-desc {
+      color: var(--text-muted);
+      max-width: 650px;
+      margin-bottom: 50px;
+      font-size: 16px;
+    }
+    
+    .bg-pattern {
+      background-image: radial-gradient(var(--gold-light) 0.5px, transparent 0.5px), radial-gradient(var(--gold-light) 0.5px, var(--bg-white) 0.5px);
+      background-size: 20px 20px;
+      background-position: 0 0, 10px 10px;
+    }
+
+    /* ----------------------------------------------------
+       3. STICKY HEADER & NAV
+       ---------------------------------------------------- */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      transition: var(--transition);
+      padding: 20px 0;
+    }
+    
+    header.scrolled {
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(12px);
+      box-shadow: var(--shadow-md);
+      padding: 12px 0;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+    }
+    
+    .header-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    
+    /* Logo styling */
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      z-index: 1010;
+    }
+    
+    .logo-img-wrapper {
+      width: 45px;
+      height: 45px;
+    }
+    
+    .logo-text {
+      font-family: var(--font-logo);
+      font-weight: 800;
+      font-size: 20px;
+      color: var(--primary);
+      letter-spacing: 0.5px;
+      display: flex;
+      flex-direction: column;
+      line-height: 1;
+    }
+    
+    header.scrolled .logo-text {
+      color: var(--primary);
+    }
+    
+    .logo-subtext {
+      font-family: var(--font-body);
+      font-size: 10px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--gold-dark);
+      font-weight: 600;
+      margin-top: 2px;
+    }
+    
+    /* Navigation Menu */
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+    
+    .nav-link {
+      font-weight: 600;
+      font-size: 15px;
+      color: var(--text-main);
+      position: relative;
+      padding: 6px 0;
+    }
+    
+    header:not(.scrolled) .nav-link {
+      color: var(--primary);
+    }
+    
+    header:not(.scrolled) .nav-link:hover {
+      color: var(--gold-dark);
+    }
+    
+    /* Active indicator */
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: var(--gold-gradient);
+      transition: var(--transition);
+    }
+    
+    .nav-link:hover::after,
+    .nav-link.active::after {
+      width: 100%;
+    }
+    
+    .nav-link.active {
+      color: var(--gold-dark) !important;
+    }
+    
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    
+    /* Hamburger Menu Icon */
+    .hamburger {
+      display: none;
+      cursor: pointer;
+      z-index: 1010;
+      background: none;
+      border: none;
+      outline: none;
+      padding: 8px;
+    }
+    
+    .hamburger span {
+      display: block;
+      width: 25px;
+      height: 3px;
+      background: var(--primary);
+      margin: 5px 0;
+      transition: var(--transition);
+      border-radius: 3px;
+    }
+    
+    /* ----------------------------------------------------
+       4. HERO SECTION
+       ---------------------------------------------------- */
+    .hero {
+      background: radial-gradient(circle at 10% 20%, rgba(254, 252, 232, 0.7) 0%, rgba(255, 255, 255, 1) 90%);
+      padding-top: 160px;
+      padding-bottom: 100px;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    /* Decorative SVG Elements */
+    .hero-decor-1 {
+      position: absolute;
+      top: 10%;
+      right: -5%;
+      width: 300px;
+      height: 300px;
+      opacity: 0.08;
+      pointer-events: none;
+      color: var(--primary);
+    }
+    
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 60px;
+      align-items: center;
+    }
+    
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+    
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      background: rgba(6, 78, 59, 0.08);
+      color: var(--primary);
+      border-radius: 50px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 24px;
+      border: 1px solid rgba(212, 175, 55, 0.3);
+    }
+    
+    .hero-badge i {
+      color: var(--gold-dark);
+    }
+    
+    .hero-heading {
+      font-size: 54px;
+      color: var(--primary);
+      margin-bottom: 24px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+    }
+    
+    .hero-heading span {
+      background: var(--gold-gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      position: relative;
+    }
+    
+    .hero-subheading {
+      font-size: 18px;
+      color: var(--primary-medium);
+      font-weight: 600;
+      margin-bottom: 16px;
+      line-height: 1.5;
+    }
+    
+    .hero-desc {
+      font-size: 15px;
+      color: var(--text-muted);
+      margin-bottom: 36px;
+      line-height: 1.7;
+    }
+    
+    .hero-btns {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    
+    /* Hero Image Arch Frame */
+    .hero-image-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      z-index: 2;
+    }
+    
+    .hero-image-wrapper {
+      position: relative;
+      width: 100%;
+      max-width: 450px;
+    }
+    
+    .hero-image-frame {
+      width: 100%;
+      padding-top: 125%; /* Arch proportions */
+      position: relative;
+      border-radius: 250px 250px 30px 30px; /* Islamic Arch Shape */
+      border: 6px solid var(--gold);
+      overflow: hidden;
+      box-shadow: var(--shadow-xl);
+      background: var(--primary);
+    }
+    
+    .hero-image-frame img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+    
+    .hero-image-frame:hover img {
+      transform: scale(1.05);
+    }
+    
+    /* Decorative Background for Hero Image */
+    .hero-img-glow {
+      position: absolute;
+      width: 110%;
+      height: 110%;
+      background: radial-gradient(circle, rgba(212,175,55,0.15) 0%, rgba(255,255,255,0) 70%);
+      top: -5%;
+      left: -5%;
+      z-index: 1;
+      pointer-events: none;
+    }
+    
+    /* ----------------------------------------------------
+       5. STATS SECTION (Premium Addition)
+       ---------------------------------------------------- */
+    .stats-bar {
+      background: var(--emerald-gradient);
+      color: var(--text-white);
+      padding: 40px 0;
+      box-shadow: var(--shadow-lg);
+      border-top: 4px solid var(--gold);
+      position: relative;
+      z-index: 10;
+    }
+    
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 30px;
+      text-align: center;
+    }
+    
+    .stat-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+    
+    .stat-icon {
+      font-size: 28px;
+      color: var(--gold);
+      margin-bottom: 4px;
+    }
+    
+    .stat-number {
+      font-family: var(--font-heading);
+      font-size: 32px;
+      font-weight: 800;
+      line-height: 1;
+    }
+    
+    .stat-label {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: rgba(255, 255, 255, 0.8);
+      font-weight: 600;
+    }
+
+    /* ----------------------------------------------------
+       6. COURSES SECTION
+       ---------------------------------------------------- */
+    .courses {
+      background-color: var(--bg-alt);
+    }
+    
+    .courses-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 30px;
+    }
+    
+    /* Custom Course Cards */
+    .course-card {
+      background: var(--bg-white);
+      border-radius: var(--border-radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid rgba(6, 78, 59, 0.05);
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+    
+    .course-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: transparent;
+      transition: var(--transition);
+    }
+    
+    .course-card:hover {
+      transform: translateY(-8px);
+      box-shadow: var(--shadow-lg);
+      border-color: rgba(212, 175, 55, 0.3);
+    }
+    
+    .course-card:hover::before {
+      background: var(--gold-gradient);
+    }
+    
+    .course-image-box {
+      height: 180px;
+      background: var(--emerald-gradient);
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-white);
+      overflow: hidden;
+    }
+    
+    /* Islamic Pattern Background inside image box */
+    .course-pattern {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0.06;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cpath d='M30 0 L45 15 L60 30 L45 45 L30 60 L15 45 L0 30 L15 15 Z' fill='%23ffffff'/%3E%3C/svg%3E");
+      background-size: 40px 40px;
+    }
+    
+    .course-icon-container {
+      width: 80px;
+      height: 80px;
+      background: rgba(255, 255, 255, 0.15);
+      border: 2px solid var(--gold);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 32px;
+      color: var(--gold-light);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      z-index: 2;
+      transition: var(--transition);
+    }
+    
+    .course-card:hover .course-icon-container {
+      transform: scale(1.1) rotate(15deg);
+      background: rgba(255, 255, 255, 0.25);
+    }
+    
+    .course-badge {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      background: rgba(255, 255, 255, 0.9);
+      color: var(--primary);
+      padding: 4px 12px;
+      font-size: 11px;
+      font-weight: 700;
+      border-radius: 30px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      box-shadow: var(--shadow-sm);
+    }
+    
+    .course-content {
+      padding: 28px;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    
+    .course-title {
+      font-size: 22px;
+      color: var(--primary);
+      margin-bottom: 12px;
+      font-weight: 700;
+    }
+    
+    .course-desc {
+      font-size: 14.5px;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+      flex-grow: 1;
+      line-height: 1.6;
+    }
+    
+    .course-details {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-top: 1px solid rgba(0,0,0,0.06);
+      padding-top: 16px;
+      margin-bottom: 20px;
+    }
+    
+    .course-detail-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+    
+    .course-detail-item i {
+      color: var(--gold-dark);
+    }
+    
+    .course-btn {
+      width: 100%;
+      padding: 12px;
+      border-radius: 50px;
+      border: 1px solid var(--primary);
+      background: transparent;
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 14px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: var(--transition);
+    }
+    
+    .course-card:hover .course-btn {
+      background: var(--primary);
+      color: var(--text-white);
+    }
+    
+    .course-btn:hover {
+      background: var(--gold-gradient) !important;
+      border-color: transparent !important;
+      color: var(--text-white) !important;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 10px rgba(180, 83, 9, 0.2);
+    }
+
+    /* ----------------------------------------------------
+       7. ABOUT SECTION
+       ---------------------------------------------------- */
+    .about {
+      background: var(--bg-cream);
+      position: relative;
+    }
+    
+    .about-decor {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 250px;
+      height: 250px;
+      opacity: 0.05;
+      pointer-events: none;
+      color: var(--primary);
+    }
+    
+    .about-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 60px;
+      align-items: center;
+    }
+    
+    .about-text {
+      position: relative;
+    }
+    
+    .about-quote {
+      font-size: 18px;
+      font-style: italic;
+      color: var(--primary);
+      border-left: 4px solid var(--gold);
+      padding-left: 20px;
+      margin-bottom: 24px;
+      line-height: 1.5;
+    }
+    
+    .about-bullets {
+      margin-top: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    
+    .about-bullet-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    
+    .about-bullet-icon {
+      color: var(--gold-dark);
+      background: rgba(212, 175, 55, 0.15);
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    
+    .about-bullet-content h4 {
+      font-size: 16px;
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+    
+    .about-bullet-content p {
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+    
+    /* Pillars Grid */
+    .about-pillars {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+    
+    .pillar-card {
+      background: var(--bg-white);
+      padding: 30px;
+      border-radius: var(--border-radius-md);
+      box-shadow: var(--shadow-sm);
+      border: 1px solid rgba(0,0,0,0.03);
+      transition: var(--transition);
+      text-align: center;
+    }
+    
+    .pillar-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+      border-color: rgba(212, 175, 55, 0.2);
+    }
+    
+    .pillar-icon {
+      width: 60px;
+      height: 60px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      margin: 0 auto 20px auto;
+      border: 1px solid rgba(6, 78, 59, 0.1);
+      transition: var(--transition);
+    }
+    
+    .pillar-card:hover .pillar-icon {
+      background: var(--primary);
+      color: var(--text-white);
+      transform: scale(1.05);
+    }
+    
+    .pillar-title {
+      font-size: 17px;
+      color: var(--primary);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    
+    .pillar-desc {
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+
+    /* ----------------------------------------------------
+       8. TESTIMONIALS SECTION (Premium Addition)
+       ---------------------------------------------------- */
+    .testimonials {
+      background-color: var(--bg-white);
+    }
+    
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+    }
+    
+    .testimonial-card {
+      background: var(--bg-alt);
+      border-radius: var(--border-radius-md);
+      padding: 35px;
+      position: relative;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid rgba(0,0,0,0.02);
+      transition: var(--transition);
+    }
+    
+    .testimonial-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+      background: var(--bg-white);
+      border-color: rgba(212, 175, 55, 0.2);
+    }
+    
+    .quote-icon {
+      position: absolute;
+      top: 30px;
+      right: 35px;
+      font-size: 32px;
+      color: rgba(212, 175, 55, 0.2);
+    }
+    
+    .stars {
+      color: var(--gold-dark);
+      font-size: 14px;
+      margin-bottom: 16px;
+    }
+    
+    .testimonial-text {
+      font-size: 15px;
+      color: var(--text-muted);
+      line-height: 1.7;
+      margin-bottom: 24px;
+      font-style: italic;
+    }
+    
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    
+    .author-avatar {
+      width: 45px;
+      height: 45px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: var(--text-white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 16px;
+      border: 2px solid var(--gold);
+    }
+    
+    .author-info h4 {
+      font-size: 15px;
+      color: var(--primary);
+      font-weight: 700;
+    }
+    
+    .author-info p {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* ----------------------------------------------------
+       9. CONTACT SECTION
+       ---------------------------------------------------- */
+    .contact {
+      background-color: var(--bg-alt);
+    }
+    
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 60px;
+      align-items: stretch;
+    }
+    
+    /* Contact details side */
+    .contact-info-wrapper {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    
+    .contact-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    
+    .contact-item-card {
+      background: var(--bg-white);
+      border-radius: var(--border-radius-md);
+      padding: 24px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid rgba(0,0,0,0.02);
+      transition: var(--transition);
+    }
+    
+    .contact-item-card:hover {
+      transform: translateX(5px);
+      box-shadow: var(--shadow-md);
+      border-color: rgba(6, 78, 59, 0.1);
+    }
+    
+    .contact-item-icon {
+      width: 50px;
+      height: 50px;
+      background: var(--primary-soft);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      color: var(--primary);
+      flex-shrink: 0;
+      border: 1px solid rgba(6, 78, 59, 0.05);
+    }
+    
+    .contact-item-details h4 {
+      font-size: 15px;
+      color: var(--primary);
+      margin-bottom: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    
+    .contact-item-details p, .contact-item-details a {
+      font-size: 15px;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+    
+    .contact-item-details a:hover {
+      color: var(--gold-dark);
+    }
+    
+    /* Inquiry form side */
+    .contact-form-container {
+      background: var(--bg-white);
+      border-radius: var(--border-radius-md);
+      padding: 40px;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid rgba(212, 175, 55, 0.15);
+    }
+    
+    .contact-form-container h3 {
+      font-size: 26px;
+      color: var(--primary);
+      margin-bottom: 24px;
+      font-weight: 700;
+    }
+    
+    .form-group {
+      margin-bottom: 20px;
+    }
+    
+    .form-group label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-main);
+      margin-bottom: 8px;
+    }
+    
+    .form-control {
+      width: 100%;
+      padding: 12px 16px;
+      font-family: var(--font-body);
+      font-size: 14.5px;
+      border: 1px solid #cbd5e1;
+      border-radius: var(--border-radius-sm);
+      outline: none;
+      transition: var(--transition);
+      background-color: var(--bg-alt);
+    }
+    
+    .form-control:focus {
+      border-color: var(--primary);
+      background-color: var(--bg-white);
+      box-shadow: 0 0 0 3px rgba(6, 78, 59, 0.1);
+    }
+    
+    textarea.form-control {
+      resize: vertical;
+      min-height: 120px;
+    }
+    
+    .contact-form-btn {
+      width: 100%;
+    }
+
+    /* ----------------------------------------------------
+       10. FOOTER
+       ---------------------------------------------------- */
+    footer {
+      background: var(--bg-dark);
+      color: var(--text-white);
+      padding: 80px 0 30px 0;
+      position: relative;
+      overflow: hidden;
+      border-top: 5px solid var(--gold);
+    }
+    
+    footer::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 300px;
+      height: 300px;
+      background-image: radial-gradient(var(--gold) 0.5px, transparent 0.5px);
+      background-size: 15px 15px;
+      opacity: 0.05;
+      pointer-events: none;
+    }
+    
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr 1fr;
+      gap: 60px;
+      margin-bottom: 60px;
+    }
+    
+    .footer-brand {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    
+    .footer-logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    
+    .footer-logo-text {
+      font-family: var(--font-logo);
+      font-weight: 800;
+      font-size: 20px;
+      color: var(--gold-light);
+      letter-spacing: 0.5px;
+      line-height: 1;
+    }
+    
+    .footer-logo-subtext {
+      font-family: var(--font-body);
+      font-size: 10px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 600;
+      margin-top: 2px;
+    }
+    
+    .footer-desc {
+      color: rgba(255, 255, 255, 0.7);
+      font-size: 14.5px;
+      line-height: 1.6;
+    }
+    
+    .social-links {
+      display: flex;
+      gap: 12px;
+    }
+    
+    .social-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-white);
+      font-size: 16px;
+      transition: var(--transition);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+    
+    .social-icon:hover {
+      background: var(--gold-gradient);
+      color: var(--text-white);
+      transform: translateY(-3px);
+      box-shadow: 0 4px 10px rgba(180, 83, 9, 0.3);
+    }
+    
+    /* Footer links */
+    .footer-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--gold);
+      margin-bottom: 24px;
+      position: relative;
+      padding-bottom: 8px;
+    }
+    
+    .footer-title::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 35px;
+      height: 2px;
+      background: var(--gold);
+    }
+    
+    .footer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    
+    .footer-links a {
+      color: rgba(255, 255, 255, 0.7);
+      font-size: 14.5px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    
+    .footer-links a:hover {
+      color: var(--gold);
+      padding-left: 6px;
+    }
+    
+    .footer-contact-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    
+    .footer-contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.7);
+    }
+    
+    .footer-contact-item i {
+      color: var(--gold);
+      font-size: 16px;
+      margin-top: 3px;
+    }
+    
+    /* Copyright */
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding-top: 30px;
+      text-align: center;
+      font-size: 13.5px;
+      color: rgba(255, 255, 255, 0.5);
+    }
+
+    /* ----------------------------------------------------
+       11. MODAL REGISTRATION FORM
+       ---------------------------------------------------- */
+    .modal-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(2, 44, 34, 0.7);
+      backdrop-filter: blur(8px);
+      z-index: 2000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      transition: var(--transition);
+      padding: 20px;
+    }
+    
+    .modal-overlay.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+    
+    .modal-container {
+      background: var(--bg-white);
+      width: 100%;
+      max-width: 600px;
+      border-radius: var(--border-radius-md);
+      box-shadow: var(--shadow-xl);
+      border: 3px solid var(--gold);
+      overflow-y: auto;
+      max-height: 90vh;
+      position: relative;
+      transform: scale(0.9);
+      transition: var(--transition);
+    }
+    
+    .modal-overlay.open .modal-container {
+      transform: scale(1);
+    }
+    
+    .modal-header {
+      background: var(--emerald-gradient);
+      color: var(--text-white);
+      padding: 24px 30px;
+      position: relative;
+    }
+    
+    .modal-header h3 {
+      font-size: 22px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    
+    .modal-header p {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.8);
+    }
+    
+    .modal-close {
+      position: absolute;
+      top: 24px;
+      right: 24px;
+      background: rgba(255, 255, 255, 0.1);
+      border: none;
+      color: var(--text-white);
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 16px;
+      transition: var(--transition);
+    }
+    
+    .modal-close:hover {
+      background: rgba(255, 255, 255, 0.2);
+      transform: rotate(90deg);
+    }
+    
+    .modal-body {
+      padding: 30px;
+    }
+    
+    .modal-form {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+    
+    .modal-form .form-group-full {
+      grid-column: span 2;
+    }
+    
+    .modal-form label {
+      display: block;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--primary);
+      margin-bottom: 6px;
+    }
+    
+    .modal-form .form-control {
+      padding: 10px 14px;
+      font-size: 14px;
+      border: 1.5px solid #cbd5e1;
+    }
+    
+    .modal-form .form-control:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(6, 78, 59, 0.15);
+    }
+    
+    .gender-radio-group {
+      display: flex;
+      gap: 20px;
+      padding-top: 10px;
+    }
+    
+    .gender-radio-label {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      font-weight: 500 !important;
+      color: var(--text-main) !important;
+      font-size: 14px !important;
+    }
+    
+    .gender-radio-label input {
+      accent-color: var(--primary);
+      width: 16px;
+      height: 16px;
+    }
+    
+    .modal-submit-btn {
+      grid-column: span 2;
+      margin-top: 10px;
+      padding: 14px 20px;
+    }
+    
+    /* Error messaging */
+    .error-msg {
+      font-size: 11px;
+      color: #dc2626;
+      margin-top: 4px;
+      font-weight: 500;
+      display: none;
+    }
+    
+    /* Success screen within modal */
+    .success-container {
+      display: none;
+      text-align: center;
+      padding: 40px 20px;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    
+    .success-icon-wrapper {
+      width: 80px;
+      height: 80px;
+      background: var(--primary-soft);
+      border: 3px solid var(--gold);
+      color: var(--primary-medium);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 40px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow-md);
+      position: relative;
+    }
+    
+    .success-container h3 {
+      font-size: 24px;
+      color: var(--primary);
+      margin-bottom: 12px;
+      font-weight: 700;
+    }
+    
+    .success-container p {
+      color: var(--text-muted);
+      font-size: 15px;
+      margin-bottom: 30px;
+      max-width: 380px;
+      line-height: 1.6;
+    }
+    
+    .success-close-btn {
+      min-width: 150px;
+    }
+
+    /* Helper styles to lock scroll when modal is open */
+    .no-scroll {
+      overflow: hidden;
+    }
+
+    /* ----------------------------------------------------
+       12. RESPONSIVE MEDIA QUERIES
+       ---------------------------------------------------- */
+    
+    /* Tablet & Desktop sizes (less than 1024px) */
+    @media (max-width: 1024px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 50px;
+        text-align: center;
+      }
+      
+      .hero-badge {
+        justify-content: center;
+      }
+      
+      .hero-btns {
+        justify-content: center;
+      }
+      
+      .hero-image-container {
+        order: -1; /* Place image on top on tablet/mobile */
+      }
+      
+      .hero-image-wrapper {
+        max-width: 320px;
+      }
+      
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+      }
+      
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+      
+      .about-pillars {
+        order: 2;
+      }
+      
+      .testimonials-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+      
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+      }
+      
+      .footer-brand {
+        grid-column: span 2;
+      }
+    }
+    
+    /* Mobile sizes (less than 768px) */
+    @media (max-width: 768px) {
+      section {
+        padding: 60px 0;
+      }
+      
+      .hero {
+        padding-top: 120px;
+        padding-bottom: 60px;
+      }
+      
+      .hero-heading {
+        font-size: 38px;
+      }
+      
+      .section-title {
+        font-size: 30px;
+      }
+      
+      /* Navigation Hamburger */
+      .hamburger {
+        display: block;
+      }
+      
+      .nav-menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 280px;
+        height: 100vh;
+        background: var(--bg-white);
+        box-shadow: var(--shadow-xl);
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 100px 40px;
+        gap: 24px;
+        transition: var(--transition);
+        z-index: 1005;
+        border-left: 2px solid var(--gold);
+      }
+      
+      .nav-menu.open {
+        right: 0;
+      }
+      
+      .header-actions .btn {
+        display: none; /* Hide header Join Now button on mobile to prevent clutter */
+      }
+      
+      /* Hamburger Close Transition */
+      .hamburger.open span:nth-child(1) {
+        transform: rotate(45deg) translate(5px, 6px);
+        background: var(--gold-dark);
+      }
+      .hamburger.open span:nth-child(2) {
+        opacity: 0;
+      }
+      .hamburger.open span:nth-child(3) {
+        transform: rotate(-45deg) translate(5px, -6px);
+        background: var(--gold-dark);
+      }
+      
+      .testimonials-grid {
+        grid-template-columns: 1fr;
+      }
+      
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+      
+      .footer-brand {
+        grid-column: span 1;
+      }
+      
+      .modal-form {
+        grid-template-columns: 1fr;
+      }
+      
+      .modal-form .form-group-full,
+      .modal-submit-btn {
+        grid-column: span 1;
+      }
+    }
+    
+    @media (max-width: 480px) {
+      .stats-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+      
+      .hero-btns {
+        flex-direction: column;
+      }
+      
+      .hero-btns .btn {
+        width: 100%;
+      }
+      
+      .contact-form-container {
+        padding: 24px;
+      }
+      
+      .modal-body {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ----------------------------------------------------
+       HEADER & NAVIGATION
+       ---------------------------------------------------- -->
+  <header id="header">
+    <div class="container header-container">
+      <!-- Logo -->
+      <a href="#home" class="logo">
+        <div class="logo-img-wrapper">
+          <!-- Custom Rub-el-Hizb SVG Logo -->
+          <svg viewBox="0 0 100 100" width="100%" height="100%">
+            <!-- Outer Gold Star -->
+            <rect x="20" y="20" width="60" height="60" fill="#d4af37" rx="3" transform="rotate(0 50 50)"></rect>
+            <rect x="20" y="20" width="60" height="60" fill="#d4af37" rx="3" transform="rotate(45 50 50)"></rect>
+            <!-- Inner Green Star -->
+            <rect x="23" y="23" width="54" height="54" fill="#064e3b" rx="2" transform="rotate(0 50 50)"></rect>
+            <rect x="23" y="23" width="54" height="54" fill="#064e3b" rx="2" transform="rotate(45 50 50)"></rect>
+            <!-- Gold Center Circle -->
+            <circle cx="50" cy="50" r="18" fill="#d4af37"></circle>
+            <circle cx="50" cy="50" r="15" fill="#064e3b"></circle>
+            <!-- Text OQA inside -->
+            <text x="50" y="54" font-family="'Cinzel', serif" font-weight="900" font-size="10.5" fill="#d4af37" text-anchor="middle" letter-spacing="0.2">OQA</text>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span>Orhan Quran</span>
+          <span class="logo-subtext">Academy</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Menu -->
+      <nav class="nav-menu" id="navMenu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#courses" class="nav-link">Courses</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- CTA Action Button -->
+      <div class="header-actions">
+        <button class="btn btn-primary open-modal-btn">Join Now</button>
+        <!-- Hamburger Icon -->
+        <button class="hamburger" id="hamburgerBtn" aria-label="Toggle Navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ----------------------------------------------------
+       HERO SECTION
+       ---------------------------------------------------- -->
+  <section class="hero" id="home">
+    <!-- Star Deco Pattern -->
+    <svg class="hero-decor-1" viewBox="0 0 100 100">
+      <rect x="25" y="25" width="50" height="50" fill="none" stroke="currentColor" stroke-width="0.5" transform="rotate(0 50 50)"></rect>
+      <rect x="25" y="25" width="50" height="50" fill="none" stroke="currentColor" stroke-width="0.5" transform="rotate(45 50 50)"></rect>
+      <circle cx="50" cy="50" r="15" fill="none" stroke="currentColor" stroke-width="0.5"></circle>
+    </svg>
+    
+    <div class="container hero-grid">
+      <!-- Left Content Column -->
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i class="fa-solid fa-star-and-crescent"></i>
+          <span>Authentic Online Islamic Education</span>
+        </div>
+        <h1 class="hero-heading">
+          Learn the Holy Quran<br>with Proper <span>Tajweed</span>
+        </h1>
+        <p class="hero-subheading">
+          Orhan Quran Academy provides quality online Quran education for children and adults. Our qualified teachers help students learn Quran reading, Tajweed, memorization (Hifz), and Islamic studies in a friendly and professional environment.
+        </p>
+        <p class="hero-desc">
+          Join our academy and strengthen your connection with the Holy Quran. We offer one-on-one classes, flexible schedules, experienced tutors, and a supportive learning environment for students worldwide.
+        </p>
+        <div class="hero-btns">
+          <button class="btn btn-primary open-modal-btn">Join Now <i class="fa-solid fa-arrow-right"></i></button>
+          <a href="#about" class="btn btn-secondary">Learn More <i class="fa-solid fa-circle-info"></i></a>
+        </div>
+      </div>
+
+      <!-- Right Image Column (Islamic Arch Frame) -->
+      <div class="hero-image-container">
+        <div class="hero-img-glow"></div>
+        <div class="hero-image-wrapper">
+          <div class="hero-image-frame">
+            <!-- Referencing the generated image copied to project workspace -->
+            <img src="hero_quran.png" alt="Holy Quran on a wooden stand (Rehal)" width="450" height="562">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ----------------------------------------------------
+       STATS BAR SECTION
+       ---------------------------------------------------- -->
+  <section class="stats-bar">
+    <div class="container stats-grid">
+      <div class="stat-item">
+        <div class="stat-icon"><i class="fa-solid fa-users"></i></div>
+        <span class="stat-number">100%</span>
+        <span class="stat-label">One-on-One Classes</span>
+      </div>
+      <div class="stat-item">
+        <div class="stat-icon"><i class="fa-solid fa-clock"></i></div>
+        <span class="stat-number">24/7</span>
+        <span class="stat-label">Flexible Schedules</span>
+      </div>
+      <div class="stat-item">
+        <div class="stat-icon"><i class="fa-solid fa-user-tie"></i></div>
+        <span class="stat-number">Certified</span>
+        <span class="stat-label">Male & Female Tutors</span>
+      </div>
+      <div class="stat-item">
+        <div class="stat-icon"><i class="fa-solid fa-globe"></i></div>
+        <span class="stat-number">Global</span>
+        <span class="stat-label">Students Worldwide</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ----------------------------------------------------
+       COURSES SECTION
+       ---------------------------------------------------- -->
+  <section class="courses" id="courses">
+    <div class="container">
+      <div class="section-header" style="text-align: center; display: flex; flex-direction: column; align-items: center;">
+        <span class="section-tag">Academic Programs</span>
+        <h2 class="section-title">Our Featured <span>Courses</span></h2>
+        <p class="section-desc">We offer structured online curriculum tailored for all age groups and proficiency levels, guided by certified Quran teachers.</p>
+      </div>
+
+      <div class="courses-grid">
+        <!-- 1. Noorani Qaida -->
+        <div class="course-card">
+          <div class="course-badge">Beginner</div>
+          <div class="course-image-box">
+            <div class="course-pattern"></div>
+            <div class="course-icon-container">
+              <i class="fa-solid fa-book-open"></i>
+            </div>
+          </div>
+          <div class="course-content">
+            <h3 class="course-title">Noorani Qaida</h3>
+            <p class="course-desc">The foundation course for beginners. Learn Arabic alphabets, pronunciation, joint letters, and essential phonetics rules necessary to start reading the Quran.</p>
+            <div class="course-details">
+              <span class="course-detail-item"><i class="fa-solid fa-calendar-days"></i> Flexible</span>
+              <span class="course-detail-item"><i class="fa-solid fa-layer-group"></i> All Ages</span>
+            </div>
+            <button class="course-btn enroll-btn" data-course="Noorani Qaida">Enroll Now <i class="fa-solid fa-chevron-right"></i></button>
+          </div>
+        </div>
+
+        <!-- 2. Quran Reading -->
+        <div class="course-card">
+          <div class="course-badge">Intermediate</div>
+          <div class="course-image-box">
+            <div class="course-pattern"></div>
+            <div class="course-icon-container">
+              <i class="fa-solid fa-book-quran"></i>
+            </div>
+          </div>
+          <div class="course-content">
+            <h3 class="course-title">Quran Reading</h3>
+            <p class="course-desc">Develop fluency in reciting the Holy Quran. This course guides students to read the Quranic text smoothly, applying core pronunciations and reading standards.</p>
+            <div class="course-details">
+              <span class="course-detail-item"><i class="fa-solid fa-calendar-days"></i> Flexible</span>
+              <span class="course-detail-item"><i class="fa-solid fa-layer-group"></i> Kids & Adults</span>
+            </div>
+            <button class="course-btn enroll-btn" data-course="Quran Reading">Enroll Now <i class="fa-solid fa-chevron-right"></i></button>
+          </div>
+        </div>
+
+        <!-- 3. Tajweed Course -->
+        <div class="course-card">
+          <div class="course-badge">Recommended</div>
+          <div class="course-image-box">
+            <div class="course-pattern"></div>
+            <div class="course-icon-container">
+              <i class="fa-solid fa-award"></i>
+            </div>
+          </div>
+          <div class="course-content">
+            <h3 class="course-title">Tajweed Course</h3>
+            <p class="course-desc">Master the rules of recitation. Learn the articulation points of letters, rules of Noon & Meem Sakinah, prolongations (Madd), and perfect your beautiful recitation.</p>
+            <div class="course-details">
+              <span class="course-detail-item"><i class="fa-solid fa-calendar-days"></i> Flexible</span>
+              <span class="course-detail-item"><i class="fa-solid fa-layer-group"></i> Intermediate+</span>
+            </div>
+            <button class="course-btn enroll-btn" data-course="Tajweed Course">Enroll Now <i class="fa-solid fa-chevron-right"></i></button>
+          </div>
+        </div>
+
+        <!-- 4. Hifz-ul-Quran -->
+        <div class="course-card">
+          <div class="course-badge">Advanced</div>
+          <div class="course-image-box">
+            <div class="course-pattern"></div>
+            <div class="course-icon-container">
+              <i class="fa-solid fa-brain"></i>
+            </div>
+          </div>
+          <div class="course-content">
+            <h3 class="course-title">Hifz-ul-Quran</h3>
+            <p class="course-desc">Memorize the Holy Quran with customized, step-by-step schedules. Our teachers guide students with daily lessons, revisions, and reinforcement techniques.</p>
+            <div class="course-details">
+              <span class="course-detail-item"><i class="fa-solid fa-calendar-days"></i> Flexible</span>
+              <span class="course-detail-item"><i class="fa-solid fa-layer-group"></i> Dedicated Students</span>
+            </div>
+            <button class="course-btn enroll-btn" data-course="Hifz-ul-Quran">Enroll Now <i class="fa-solid fa-chevron-right"></i></button>
+          </div>
+        </div>
+
+        <!-- 5. Basic Islamic Studies -->
+        <div class="course-card">
+          <div class="course-badge">Essential</div>
+          <div class="course-image-box">
+            <div class="course-pattern"></div>
+            <div class="course-icon-container">
+              <i class="fa-solid fa-mosque"></i>
+            </div>
+          </div>
+          <div class="course-content">
+            <h3 class="course-title">Basic Islamic Studies</h3>
+            <p class="course-desc">Learn key Islamic pillars: Salah (prayer) steps, daily Duas, Sunnahs, Aqeedah, Seerah of Prophet Muhammad (PBUH), Islamic manners (Akhlaq), and values.</p>
+            <div class="course-details">
+              <span class="course-detail-item"><i class="fa-solid fa-calendar-days"></i> Flexible</span>
+              <span class="course-detail-item"><i class="fa-solid fa-layer-group"></i> Perfect for Kids</span>
+            </div>
+            <button class="course-btn enroll-btn" data-course="Basic Islamic Studies">Enroll Now <i class="fa-solid fa-chevron-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ----------------------------------------------------
+       ABOUT SECTION
+       ---------------------------------------------------- -->
+  <section class="about" id="about">
+    <!-- Star Deco Pattern -->
+    <svg class="about-decor" viewBox="0 0 100 100">
+      <rect x="20" y="20" width="60" height="60" fill="none" stroke="currentColor" stroke-width="0.3" transform="rotate(15 50 50)"></rect>
+      <rect x="20" y="20" width="60" height="60" fill="none" stroke="currentColor" stroke-width="0.3" transform="rotate(60 50 50)"></rect>
+    </svg>
+
+    <div class="container about-grid">
+      <!-- Left Column: Content -->
+      <div class="about-text">
+        <span class="section-tag">Who We Are</span>
+        <h2 class="section-title">About <span>Orhan Quran Academy</span></h2>
+        <p class="about-quote">"We are dedicated to spreading Quranic education through modern online learning methods. Our mission is to make Quran learning easy, accessible, and effective for students of all ages."</p>
+        <p class="section-desc" style="margin-bottom: 24px;">At Orhan Quran Academy, we bridge the gap between traditional learning and modern convenience. We understand the challenges of busy schedules, which is why we provide flexible 1-on-1 sessions designed to help each student progress at their own speed.</p>
+        
+        <div class="about-bullets">
+          <div class="about-bullet-item">
+            <div class="about-bullet-icon"><i class="fa-solid fa-check"></i></div>
+            <div class="about-bullet-content">
+              <h4>Structured Quranic Curriculum</h4>
+              <p>Designed systematically starting from alphabets to standard recitation and complete memorization.</p>
+            </div>
+          </div>
+          <div class="about-bullet-item">
+            <div class="about-bullet-icon"><i class="fa-solid fa-check"></i></div>
+            <div class="about-bullet-content">
+              <h4>Progress Report Monitoring</h4>
+              <p>Parents receive detailed monthly reports tracking their child's attendance, lessons, and performance.</p>
+            </div>
+          </div>
+          <div class="about-bullet-item">
+            <div class="about-bullet-icon"><i class="fa-solid fa-check"></i></div>
+            <div class="about-bullet-content">
+              <h4>Bilingual & Qualified Tutors</h4>
+              <p>Instructors fluent in English, Arabic, and Urdu, equipped with strong communication and pedagogy skills.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Pillars -->
+      <div class="about-pillars">
+        <!-- Pillar 1 -->
+        <div class="pillar-card">
+          <div class="pillar-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+          <h3 class="pillar-title">Certified Teachers</h3>
+          <p class="pillar-desc">Highly experienced tutors from prestigious Islamic universities, certified in Tajweed rules.</p>
+        </div>
+        <!-- Pillar 2 -->
+        <div class="pillar-card">
+          <div class="pillar-icon"><i class="fa-solid fa-street-view"></i></div>
+          <h3 class="pillar-title">1-on-1 Sessions</h3>
+          <p class="pillar-desc">Undivided attention for every student, ensuring error correction and faster progress.</p>
+        </div>
+        <!-- Pillar 3 -->
+        <div class="pillar-card">
+          <div class="pillar-icon"><i class="fa-solid fa-calendar"></i></div>
+          <h3 class="pillar-title">Flexible Schedule</h3>
+          <p class="pillar-desc">Schedule classes at timings that fit best with your work, school, or routine.</p>
+        </div>
+        <!-- Pillar 4 -->
+        <div class="pillar-card">
+          <div class="pillar-icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <h3 class="pillar-title">Secure Portal</h3>
+          <p class="pillar-desc">Safe learning environment for children with standard interactive software platforms.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ----------------------------------------------------
+       TESTIMONIALS SECTION (Premium Addition)
+       ---------------------------------------------------- -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header" style="text-align: center; display: flex; flex-direction: column; align-items: center;">
+        <span class="section-tag">Reviews</span>
+        <h2 class="section-title">What <span>Parents & Students</span> Say</h2>
+        <p class="section-desc">Read reviews from our students and families around the world who have joined and grown through our academy.</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <!-- Testimonial 1 -->
+        <div class="testimonial-card">
+          <i class="fa-solid fa-quote-right quote-icon"></i>
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-text">"My kids are taking Noorani Qaida and Quran Reading classes here. The teachers are incredibly patient, soft-spoken, and punctual. I highly recommend Orhan Quran Academy to everyone."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">FA</div>
+            <div class="author-info">
+              <h4>Fatima Ali</h4>
+              <p>Parent (United Kingdom)</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="testimonial-card">
+          <i class="fa-solid fa-quote-right quote-icon"></i>
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-text">"I started the Tajweed course to fix my pronunciation. My tutor is incredibly skilled and explains every rule from the roots. It has completely changed the way I recite."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">UR</div>
+            <div class="author-info">
+              <h4>Usman Riaz</h4>
+              <p>Student (United States)</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="testimonial-card">
+          <i class="fa-solid fa-quote-right quote-icon"></i>
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-text">"Hifz program at Orhan Quran Academy is exceptional. The structured daily revision plans make memorization much easier. It's safe, interactive, and fits my daughter's schedule."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">SK</div>
+            <div class="author-info">
+              <h4>Sarah Khan</h4>
+              <p>Parent (Canada)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ----------------------------------------------------
+       CONTACT SECTION
+       ---------------------------------------------------- -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header" style="text-align: center; display: flex; flex-direction: column; align-items: center;">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Contact <span>Our Academy</span></h2>
+        <p class="section-desc">Have questions about class timings, tutors, or fees? Send us a message or contact us directly. We are here to assist you.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Left: Contact Details Cards -->
+        <div class="contact-info-wrapper">
+          <div class="contact-cards">
+            <!-- 1. Phone Card -->
+            <div class="contact-item-card">
+              <div class="contact-item-icon"><i class="fa-solid fa-phone"></i></div>
+              <div class="contact-item-details">
+                <h4>Phone Number</h4>
+                <p><a href="tel:+923001234567">+92 300 1234567</a></p>
+              </div>
+            </div>
+            
+            <!-- 2. WhatsApp Card -->
+            <div class="contact-item-card">
+              <div class="contact-item-icon" style="color: #25d366; background: rgba(37, 211, 102, 0.1);"><i class="fa-brands fa-whatsapp"></i></div>
+              <div class="contact-item-details">
+                <h4>WhatsApp Chat</h4>
+                <p><a href="https://wa.me/923001234567" target="_blank">+92 300 1234567</a></p>
+              </div>
+            </div>
+
+            <!-- 3. Email Card -->
+            <div class="contact-item-card">
+              <div class="contact-item-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div class="contact-item-details">
+                <h4>Email Address</h4>
+                <p><a href="mailto:info@orhanquranacademy.com">info@orhanquranacademy.com</a></p>
+              </div>
+            </div>
+
+            <!-- 4. Address Card -->
+            <div class="contact-item-card">
+              <div class="contact-item-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="contact-item-details">
+                <h4>Our Location</h4>
+                <p>Rawalpindi, Punjab, Pakistan</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Contact Inquiry Form -->
+        <div class="contact-form-container">
+          <h3>Send Us a Message</h3>
+          <form id="inquiryForm" onsubmit="handleInquirySubmit(event)">
+            <div class="form-group">
+              <label for="inquiryName">Your Name</label>
+              <input type="text" id="inquiryName" class="form-control" placeholder="Enter your full name" required>
+            </div>
+            <div class="form-group">
+              <label for="inquiryEmail">Email Address</label>
+              <input type="email" id="inquiryEmail" class="form-control" placeholder="name@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="inquiryMessage">Message Details</label>
+              <textarea id="inquiryMessage" class="form-control" placeholder="Write your message here..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary contact-form-btn">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+          </form>
+          
+          <!-- Inquiry Success State -->
+          <div id="inquirySuccess" style="display: none; text-align: center; padding: 20px 0;">
+            <div class="success-icon-wrapper" style="width: 60px; height: 60px; font-size: 28px; margin: 0 auto 20px auto;">
+              <i class="fa-solid fa-check"></i>
+            </div>
+            <h4 style="color: var(--primary); font-size: 18px; margin-bottom: 8px;">Message Sent Successfully</h4>
+            <p style="color: var(--text-muted); font-size: 14px;">Thank you for contacting us. Our team will get back to you shortly.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ----------------------------------------------------
+       FOOTER
+       ---------------------------------------------------- -->
+  <footer>
+    <div class="container footer-grid">
+      <!-- Brand column -->
+      <div class="footer-brand">
+        <a href="#home" class="footer-logo">
+          <!-- Custom Rub-el-Hizb SVG Logo -->
+          <svg viewBox="0 0 100 100" width="45" height="45">
+            <rect x="20" y="20" width="60" height="60" fill="#d4af37" rx="3" transform="rotate(0 50 50)"></rect>
+            <rect x="20" y="20" width="60" height="60" fill="#d4af37" rx="3" transform="rotate(45 50 50)"></rect>
+            <rect x="23" y="23" width="54" height="54" fill="#064e3b" rx="2" transform="rotate(0 50 50)"></rect>
+            <rect x="23" y="23" width="54" height="54" fill="#064e3b" rx="2" transform="rotate(45 50 50)"></rect>
+            <circle cx="50" cy="50" r="18" fill="#d4af37"></circle>
+            <circle cx="50" cy="50" r="15" fill="#064e3b"></circle>
+            <text x="50" y="54" font-family="'Cinzel', serif" font-weight="900" font-size="10.5" fill="#d4af37" text-anchor="middle" letter-spacing="0.2">OQA</text>
+          </svg>
+          <div class="footer-logo-text">
+            <span>Orhan Quran</span>
+            <div class="footer-logo-subtext">Academy</div>
+          </div>
+        </a>
+        <p class="footer-desc">Providing premium and flexible online Quran recitation, Tajweed, and memorization education worldwide. Making Islamic knowledge accessible and simple for everyone.</p>
+        <div class="social-links">
+          <a href="#" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-icon" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <!-- Quick links -->
+      <div class="footer-links-col">
+        <h3 class="footer-title">Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="#home"><i class="fa-solid fa-angle-right"></i> Home</a></li>
+          <li><a href="#about"><i class="fa-solid fa-angle-right"></i> About Us</a></li>
+          <li><a href="#courses"><i class="fa-solid fa-angle-right"></i> Our Courses</a></li>
+          <li><a href="#contact"><i class="fa-solid fa-angle-right"></i> Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact details -->
+      <div class="footer-contact-col">
+        <h3 class="footer-title">Contact Info</h3>
+        <ul class="footer-contact-list">
+          <li class="footer-contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <span>+92 300 1234567</span>
+          </li>
+          <li class="footer-contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span>info@orhanquranacademy.com</span>
+          </li>
+          <li class="footer-contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Rawalpindi, Punjab, Pakistan</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+    
+    <!-- Copyright -->
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 Orhan Quran Academy. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ----------------------------------------------------
+       REGISTRATION MODAL
+       ---------------------------------------------------- -->
+  <div class="modal-overlay" id="registrationModal">
+    <div class="modal-container">
+      <!-- Form State -->
+      <div id="modalFormContainer">
+        <div class="modal-header">
+          <h3>Admission Form</h3>
+          <p>Complete the form below to register and book a free trial class.</p>
+          <button class="modal-close" id="closeModalBtn" aria-label="Close Modal"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="modal-body">
+          <form id="enrollmentForm" class="modal-form" onsubmit="handleEnrollmentSubmit(event)">
+            
+            <!-- Student Full Name -->
+            <div class="form-group">
+              <label for="studentName">Student Full Name *</label>
+              <input type="text" id="studentName" class="form-control" placeholder="Enter student name" required>
+              <span class="error-msg" id="nameError">Full name is required.</span>
+            </div>
+            
+            <!-- Father Name -->
+            <div class="form-group">
+              <label for="fatherName">Father Name *</label>
+              <input type="text" id="fatherName" class="form-control" placeholder="Enter father name" required>
+              <span class="error-msg" id="fatherError">Father name is required.</span>
+            </div>
+            
+            <!-- Age -->
+            <div class="form-group">
+              <label for="studentAge">Age *</label>
+              <input type="number" id="studentAge" class="form-control" placeholder="Age" min="3" max="100" required>
+              <span class="error-msg" id="ageError">Please enter a valid age (3-100).</span>
+            </div>
+            
+            <!-- Gender -->
+            <div class="form-group">
+              <label>Gender *</label>
+              <div class="gender-radio-group">
+                <label class="gender-radio-label">
+                  <input type="radio" name="gender" value="Male" checked> Male
+                </label>
+                <label class="gender-radio-label">
+                  <input type="radio" name="gender" value="Female"> Female
+                </label>
+              </div>
+            </div>
+            
+            <!-- Country -->
+            <div class="form-group">
+              <label for="country">Country *</label>
+              <input type="text" id="country" class="form-control" placeholder="Country" required>
+              <span class="error-msg" id="countryError">Country is required.</span>
+            </div>
+            
+            <!-- City -->
+            <div class="form-group">
+              <label for="city">City *</label>
+              <input type="text" id="city" class="form-control" placeholder="City" required>
+              <span class="error-msg" id="cityError">City is required.</span>
+            </div>
+            
+            <!-- WhatsApp Number -->
+            <div class="form-group">
+              <label for="whatsapp">WhatsApp Number *</label>
+              <input type="tel" id="whatsapp" class="form-control" placeholder="+123 456 7890" required>
+              <span class="error-msg" id="whatsappError">Please enter a valid phone number.</span>
+            </div>
+            
+            <!-- Email Address -->
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" class="form-control" placeholder="email@example.com" required>
+              <span class="error-msg" id="emailError">Please enter a valid email address.</span>
+            </div>
+            
+            <!-- Course Dropdown -->
+            <div class="form-group">
+              <label for="courseSelect">Select Course *</label>
+              <select id="courseSelect" class="form-control" required>
+                <option value="" disabled selected>Choose a course</option>
+                <option value="Noorani Qaida">Noorani Qaida</option>
+                <option value="Quran Reading">Quran Reading</option>
+                <option value="Tajweed Course">Tajweed Course</option>
+                <option value="Hifz-ul-Quran">Hifz-ul-Quran</option>
+                <option value="Basic Islamic Studies">Basic Islamic Studies</option>
+              </select>
+              <span class="error-msg" id="courseError">Please select a course.</span>
+            </div>
+            
+            <!-- Preferred Class Timing -->
+            <div class="form-group">
+              <label for="timing">Preferred Class Timing *</label>
+              <select id="timing" class="form-control" required>
+                <option value="" disabled selected>Choose time slot</option>
+                <option value="Morning (08:00 AM - 12:00 PM)">Morning (08:00 AM - 12:00 PM)</option>
+                <option value="Afternoon (12:00 PM - 04:00 PM)">Afternoon (12:00 PM - 04:00 PM)</option>
+                <option value="Evening (04:00 PM - 08:00 PM)">Evening (04:00 PM - 08:00 PM)</option>
+                <option value="Night (08:00 PM - 12:00 AM)">Night (08:00 PM - 12:00 AM)</option>
+              </select>
+              <span class="error-msg" id="timingError">Please select preferred timing.</span>
+            </div>
+            
+            <!-- Submit Button -->
+            <button type="submit" class="btn btn-primary modal-submit-btn">Submit Admission Form <i class="fa-solid fa-paper-plane"></i></button>
+          </form>
+        </div>
+      </div>
+      
+      <!-- Success State -->
+      <div id="modalSuccessContainer" class="success-container">
+        <div class="success-icon-wrapper">
+          <i class="fa-solid fa-check"></i>
+        </div>
+        <h3>Registration Successful</h3>
+        <p>Thank you for joining Orhan Quran Academy. We will contact you soon.</p>
+        <button class="btn btn-primary success-close-btn" id="successCloseBtn">Close Window</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ----------------------------------------------------
+       JAVASCRIPT LOGIC
+       ---------------------------------------------------- -->
+  <script>
+    // Elements Selectors
+    const header = document.getElementById('header');
+    const hamburgerBtn = document.getElementById('hamburgerBtn');
+    const navMenu = document.getElementById('navMenu');
+    const registrationModal = document.getElementById('registrationModal');
+    const closeModalBtn = document.getElementById('closeModalBtn');
+    const successCloseBtn = document.getElementById('successCloseBtn');
+    const openModalBtns = document.querySelectorAll('.open-modal-btn');
+    const enrollBtns = document.querySelectorAll('.enroll-btn');
+    const courseSelect = document.getElementById('courseSelect');
+    const enrollmentForm = document.getElementById('enrollmentForm');
+    const modalFormContainer = document.getElementById('modalFormContainer');
+    const modalSuccessContainer = document.getElementById('modalSuccessContainer');
+    
+    /* --------------------------------------------------
+       1. STICKY HEADER SCROLL EFFECT
+       -------------------------------------------------- */
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        header.classList.add('scrolled');
+      } else {
+        header.classList.remove('scrolled');
+      }
+      highlightNavOnScroll();
+    });
+
+    /* --------------------------------------------------
+       2. MOBILE DRAWER MENU TOGGLE
+       -------------------------------------------------- */
+    hamburgerBtn.addEventListener('click', () => {
+      hamburgerBtn.classList.toggle('open');
+      navMenu.classList.toggle('open');
+    });
+
+    // Close mobile menu when clicking nav link
+    document.querySelectorAll('.nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        hamburgerBtn.classList.remove('open');
+        navMenu.classList.remove('open');
+      });
+    });
+
+    /* --------------------------------------------------
+       3. MODAL TOGGLE & STATE MANAGEMENT
+       -------------------------------------------------- */
+    function openModal(selectedCourse = '') {
+      registrationModal.classList.add('open');
+      document.body.classList.add('no-scroll');
+      
+      // Reset Modal screen content
+      modalFormContainer.style.display = 'block';
+      modalSuccessContainer.style.display = 'none';
+      enrollmentForm.reset();
+      clearFormErrors();
+      
+      // Pre-select course if clicked from course card
+      if (selectedCourse) {
+        courseSelect.value = selectedCourse;
+      }
+    }
+
+    function closeModal() {
+      registrationModal.classList.remove('open');
+      document.body.classList.remove('no-scroll');
+    }
+
+    // Bind event listeners to open modal buttons
+    openModalBtns.forEach(btn => {
+      btn.addEventListener('click', () => openModal());
+    });
+
+    // Bind event listeners to course-level Enroll buttons
+    enrollBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const courseName = btn.getAttribute('data-course');
+        openModal(courseName);
+      });
+    });
+
+    closeModalBtn.addEventListener('click', closeModal);
+    successCloseBtn.addEventListener('click', closeModal);
+
+    // Close when clicking overlay backdrop
+    registrationModal.addEventListener('click', (e) => {
+      if (e.target === registrationModal) {
+        closeModal();
+      }
+    });
+
+    // Close on Escape key press
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && registrationModal.classList.contains('open')) {
+        closeModal();
+      }
+    });
+
+    /* --------------------------------------------------
+       4. REGISTRATION FORM VALIDATION & SUBMISSION
+       -------------------------------------------------- */
+    function clearFormErrors() {
+      document.querySelectorAll('.error-msg').forEach(el => el.style.display = 'none');
+    }
+
+    function validateField(fieldId, errorId, condition) {
+      const field = document.getElementById(fieldId);
+      const error = document.getElementById(errorId);
+      if (condition) {
+        error.style.display = 'block';
+        return false;
+      } else {
+        error.style.display = 'none';
+        return true;
+      }
+    }
+
+    function handleEnrollmentSubmit(event) {
+      event.preventDefault();
+      clearFormErrors();
+      
+      const name = document.getElementById('studentName').value.trim();
+      const father = document.getElementById('fatherName').value.trim();
+      const age = parseInt(document.getElementById('studentAge').value.trim());
+      const country = document.getElementById('country').value.trim();
+      const city = document.getElementById('city').value.trim();
+      const whatsapp = document.getElementById('whatsapp').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const course = courseSelect.value;
+      const timing = document.getElementById('timing').value;
+      
+      let isValid = true;
+      
+      // Validations
+      if (!validateField('studentName', 'nameError', name === '')) isValid = false;
+      if (!validateField('fatherName', 'fatherError', father === '')) isValid = false;
+      if (!validateField('studentAge', 'ageError', isNaN(age) || age < 3 || age > 100)) isValid = false;
+      if (!validateField('country', 'countryError', country === '')) isValid = false;
+      if (!validateField('city', 'cityError', city === '')) isValid = false;
+      if (!validateField('whatsapp', 'whatsappError', whatsapp.length < 7)) isValid = false;
+      
+      // Email pattern check
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!validateField('email', 'emailError', !emailRegex.test(email))) isValid = false;
+      
+      if (!validateField('courseSelect', 'courseError', course === '')) isValid = false;
+      if (!validateField('timing', 'timingError', timing === '')) isValid = false;
+      
+      if (isValid) {
+        // Log simulation data
+        console.log("Enrollment Data Submitted Successfully:", {
+          name, father, age, gender: document.querySelector('input[name="gender"]:checked').value,
+          country, city, whatsapp, email, course, timing
+        });
+        
+        // Show Success Transition Screen
+        modalFormContainer.style.display = 'none';
+        modalSuccessContainer.style.display = 'flex';
+      }
+    }
+
+    /* --------------------------------------------------
+       5. CONTACT INQUIRY FORM SUBMISSION
+       -------------------------------------------------- */
+    function handleInquirySubmit(event) {
+      event.preventDefault();
+      const name = document.getElementById('inquiryName').value.trim();
+      const email = document.getElementById('inquiryEmail').value.trim();
+      const message = document.getElementById('inquiryMessage').value.trim();
+      
+      console.log("Inquiry Submitted:", { name, email, message });
+      
+      // Show confirmation screen inline
+      document.getElementById('inquiryForm').style.display = 'none';
+      document.getElementById('inquirySuccess').style.display = 'block';
+    }
+
+    /* --------------------------------------------------
+       6. SCROLL SPY - NAV ACTIVE HIGHLIGHTING
+       -------------------------------------------------- */
+    const sections = document.querySelectorAll('section');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    function highlightNavOnScroll() {
+      let currentSectionId = 'home';
+      
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 120; // offset header height
+        const sectionHeight = section.clientHeight;
+        if (window.scrollY >= sectionTop && window.scrollY < sectionTop + sectionHeight) {
+          currentSectionId = section.getAttribute('id');
+        }
+      });
+      
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === `#${currentSectionId}`) {
+          link.classList.add('active');
+        }
+      });
+    }
+  </script>
+</body>
+</html>
